@@ -8,6 +8,8 @@ public class Book {
     private String storeName;
     private String status;         // Available, Booked, Purchased, Reserved
     private int stock;
+        private int stock11;
+
 
     public Book(int bookId, String title, int authorId, String edition, double price,
                 String rackNo, String storeName, String status, int stock) {
